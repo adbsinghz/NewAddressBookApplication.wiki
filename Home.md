@@ -8,7 +8,7 @@ For this project, we have an AddressEntry Application that has been made TreeMap
 https://adbsinghz.github.io/NewAddressBookApplication/
 
 +Section C: UML/Design:
-https://github.com/adbsinghz/NewAddressBookApplication/blob/master/Screen%20Shot%202022-02-25%20at%2011.24.07%20AM.png
+![Images](https://github.com/adbsinghz/NewAddressBookApplication/blob/master/Screen%20Shot%202022-02-25%20at%2011.24.07%20AM.png)
 
 
 
